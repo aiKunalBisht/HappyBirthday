@@ -1,0 +1,76 @@
+🎂
+Birthday Gift Admin
+[0] (849,36)<a class='btn btn-secondary btn-sm' href='/admin/api/export'>⬇ Export Log />
+[1] (906,36)<button class='btn btn-secondary btn-sm'>📋 Logs />
+[2] (960,36)<button class='btn btn-danger btn-sm'>↺ Reset All />
+Gifts
+[3] (78,154)<div class='gift-item ' />
+	[4] (15,154)<span  />
+	[5] (85,154)<div  />
+		[6] (85,143)<div >Happy Birthday! />
+		[7] (85,167)<div  />
+			[8] (44,167)<span >message />
+			[9] (84,167)<span >closed />
+			[10] (119,167)<span >🎂 HB />
+[11] (78,224)<div class='gift-item selected' />
+	[12] (15,224)<span  />
+	[13] (85,224)<div  />
+		[14] (85,213)<div >Gift #2 />
+		[15] (85,237)<div  />
+			[16] (36,237)<span >trip />
+			[17] (72,237)<span >✓ opened />
+[18] (78,294)<div class='gift-item ' />
+	[19] (15,294)<span  />
+	[20] (85,294)<div  />
+		[21] (85,284)<div >Gift #3 />
+		[22] (85,307)<div  />
+			[23] (49,307)<span >experience />
+			[24] (93,307)<span >closed />
+[25] (78,364)<div class='gift-item ' />
+	[26] (15,364)<span  />
+	[27] (85,364)<div  />
+		[28] (85,354)<div >Gift #4 />
+		[29] (85,377)<div  />
+			[30] (45,377)<span >voucher />
+			[31] (86,377)<span >closed />
+[32] (78,977)<button class='btn btn-primary btn-block mt-12'>+ Add Gift />
+[33] (578,536)<section class='editor-pane' id='editor-pane' scrollable='true' />
+	Gift #2
+	[34] (516,121)<button class='btn btn-secondary btn-sm'>👁 Preview />
+	[35] (569,121)<button class='btn btn-danger btn-sm'>🗑 Delete />
+	[36] (619,121)<button class='btn btn-primary btn-sm'>💾 Save />
+	[37] (287,192)<label >Gift Type />
+	[38] (287,234)<select id='f-type' />
+	[39] (526,192)<label >Box Color />
+	[40] (526,234)<select id='f-color' />
+	[41] (287,290)<label >Title
+(shown on reveal) />
+		(shown on reveal)
+	[42] (287,332)<input id='f-title' placeholder='e.g. Goa Adventure' />
+	[43] (526,290)<label >Subtitle />
+	[44] (526,332)<input id='f-subtitle' placeholder='Short tagline' />
+	[45] (287,387)<label >Emoji />
+	[46] (198,428)<input id='f-emoji' placeholder='✈️' />
+	[47] (526,387)<label >From />
+	[48] (526,428)<input id='f-from' placeholder='Gift giver's name' />
+	[49] (406,484)<label >This is the Happy Birthday gift (triggers full-screen celebration) />
+		[50] (176,482)<input id='f-hb' />
+	Trip Details
+	[51] (287,565)<label >Destination />
+	[52] (287,607)<input id='f-trip-dest' />
+	[53] (526,565)<label >Departure City />
+	[54] (526,607)<input id='f-trip-dep' />
+	[55] (287,641)<label >Travel Dates />
+	[56] (287,683)<input id='f-trip-dates' placeholder='e.g. 15–18 Dec 2025' />
+	[57] (526,641)<label >Nights />
+	[58] (526,683)<input id='f-trip-nights' />
+	[59] (406,718)<label >Accommodation />
+	[60] (406,759)<input id='f-trip-accom' />
+	[61] (406,794)<label >Inclusions />
+	[62] (406,834)<button class='add-tag-btn'>+ Add item />
+	[63] (406,862)<label >Exclusions />
+	[64] (406,903)<button class='add-tag-btn'>+ Add item />
+	[65] (287,931)<label >Budget (₹) />
+	[66] (287,972)<input id='f-trip-budget' />
+	[67] (526,931)<label >Booking Status />
+	Booking Reference

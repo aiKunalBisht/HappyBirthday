@@ -1,0 +1,52 @@
+<current_dom_explanation>
+This is a temporary snapshot of the current page's DOM structure. The DOM will change if you navigate to or interact with another page. Use a tool like browser_get_dom to capture and preserve the DOM in your trajectory if needed for later reference.
+</current_dom_explanation>
+<current_dom>
+[
+  {
+    "color_class": "box-red",
+    "description": "A fully planned 2-night escape to a cozy mountain retreat. Think warm fires, starry skies, and zero alarms.",
+    "emoji": "\u2708\ufe0f",
+    "gift_name": "Weekend Getaway",
+    "id": 1,
+    "is_happy_birthday": false,
+    "label": "Gift 1",
+    "subtitle": "Pack your bags \u2014 it's time!",
+    "title": "The Adventure Awaits"
+  },
+  {
+    "color_class": "box-blue",
+    "description": "The latest console plus a stack of your wishlist games. Game night will never be the same.",
+    "emoji": "\ud83c\udfae",
+    "gift_name": "Gaming Bundle",
+    "id": 2,
+    "is_happy_birthday": false,
+    "label": "Gift 2",
+    "subtitle": "Because you deserve the best tech.",
+    "title": "Level Up"
+  },
+  {
+    "color_class": "box-purple",
+    "description": "A full-day premium spa package at a 5-star resort. Massages, facials, and unlimited relaxation.",
+    "emoji": "\ud83d\udc8e",
+    "gift_name": "Spa Day Experience",
+    "id": 3,
+    "is_happy_birthday": false,
+    "label": "Gift 3",
+    "subtitle": "Pamper yourself \u2014 you've earned it.",
+    "title": "Pure Luxury"
+  },
+  {
+    "color_class": "box-green",
+    "description": "This is it \u2014 your ultimate birthday surprise is waiting. Open it and prepare to be amazed!",
+    "emoji": "\ud83c\udf82",
+    "gift_name": "Custom Surprise",
+    "id": 4,
+    "is_happy_birthday": true,
+    "label": "Gift 4",
+    "subtitle": "This is the one you've been waiting for.",
+    "title": "The Big Surprise! \ud83c\udf89"
+  }
+]
+
+</current_dom>

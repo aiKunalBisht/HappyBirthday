@@ -1,0 +1,13 @@
+🎉 Special Day
+Pick a Gift,
+Priya
+!
+Rahul picked these especially for you 🎁
+Made with 💛 & a little magic  ·
+Reset
+[0] (634,334)<button aria-label='Close' class='close-btn' id='close-overlay-btn'>✕ />
+✈️
+A Surprise!
+Status
+pending
+[1] (500,639)<button class='cta-btn' id='reveal-cta-btn'>Close 🎉 />

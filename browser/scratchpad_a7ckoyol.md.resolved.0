@@ -1,0 +1,15 @@
+# Verification Plan: Birthday Gift Reveal Onboarding Flow
+
+- [ ] STEP 0: Reset session (`/reset`)
+- [ ] STEP 1: Check Splash Screen (`/`)
+- [ ] STEP 2: Advance to Name Entry (Click)
+- [ ] STEP 3: Test Empty Form Validation (Submit empty)
+- [ ] STEP 4: Fill Names and Submit ("Priya", "Rahul")
+- [ ] STEP 5: Wait for Auto-Advance to Gift Grid (Screen 4)
+- [ ] STEP 6: Test Session Persistence (Refresh)
+- [ ] STEP 7: Test Gift Reveal with Personalized HB Screen
+- [ ] STEP 8: Test Reset (`/reset` again)
+- [ ] STEP 9: Verify API Endpoint (`/api/session`)
+
+## Progress Notes
+- Initializing verification...

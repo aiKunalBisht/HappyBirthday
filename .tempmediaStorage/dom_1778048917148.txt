@@ -1,0 +1,11 @@
+🎉 Special Day
+Pick a Gift,
+Priya
+!
+Rahul picked these especially for you 🎁
+[0] (277,561)<div aria-label='Open gift 1' class='gift-card box-red' id='gift-card-1' role='button' />
+[1] (426,561)<div aria-label='Open gift 2' class='gift-card box-blue' id='gift-card-2' role='button' />
+[2] (574,561)<div aria-label='Open gift 3' class='gift-card box-purple' id='gift-card-3' role='button' />
+[3] (723,561)<div aria-label='Open gift 4' class='gift-card box-green' id='gift-card-4' role='button' />
+Made with 💛 & a little magic  ·
+Reset

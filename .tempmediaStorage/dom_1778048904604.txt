@@ -1,0 +1,6 @@
+🎂
+Who’s celebrating today?
+[0] (500,495)<input aria-label='Birthday person's name' class='name-input' id='input-celebrant' placeholder='Your name (the birthday star ⭐)' />
+[1] (500,571)<input aria-label='Gift giver's name' class='name-input' id='input-opener' placeholder='Your name (who's giving this gift 🎁)' />
+[2] (500,659)<button class='cta-btn form-submit-btn' id='form-submit-btn'>Open My Gifts → />
+We’ll personalise everything just for you

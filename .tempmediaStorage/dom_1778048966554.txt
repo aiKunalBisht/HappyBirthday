@@ -1,0 +1,10 @@
+🎂
+Birthday Gift Admin
+[0] (849,36)<a class='btn btn-secondary btn-sm' href='/admin/api/export'>⬇ Export Log />
+[1] (906,36)<button class='btn btn-secondary btn-sm'>📋 Logs />
+[2] (960,36)<button class='btn btn-danger btn-sm'>↺ Reset All />
+Gifts
+[3] (78,977)<button class='btn btn-primary btn-block mt-12'>+ Add Gift />
+👈
+Select a gift from the sidebar to edit it
+Failed to load gifts: Failed to execute 'fetch' on 'Window': Request cannot be constructed from a URL that includes credentials: /admin/api/gifts

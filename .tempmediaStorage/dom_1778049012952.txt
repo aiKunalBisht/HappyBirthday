@@ -1,0 +1,53 @@
+🎂
+Birthday Gift Admin
+⬇ Export Log
+📋 Logs
+↺ Reset All
+Gifts
+Happy Birthday!
+message
+closed
+🎂 HB
+Gift #2
+trip
+✓ opened
+Gift #3
+experience
+closed
+Gift #4
+voucher
+closed
++ Add Gift
+[0] (578,536)<section class='editor-pane' id='editor-pane' scrollable='true' />
+	Gift #2
+	👁 Preview
+	🗑 Delete
+	💾 Save
+	Gift Type
+	Box Color
+	Title
+	(shown on reveal)
+	Subtitle
+	Emoji
+	From
+	This is the Happy Birthday gift (triggers full-screen celebration)
+	Trip Details
+	Destination
+	Departure City
+	Travel Dates
+	Nights
+	Accommodation
+	Inclusions
+	+ Add item
+	Exclusions
+	+ Add item
+	Budget (₹)
+	Booking Status
+	Booking Reference
+[1] (653,348)<button class='modal-close'>✕ />
+Preview — as the birthday person sees it
+Sun, sand & good vibes
+✈️
+Goa Getaway
+Status
+pending
